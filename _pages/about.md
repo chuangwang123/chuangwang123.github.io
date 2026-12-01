@@ -50,8 +50,8 @@ My research interests include computer vision, 3D generation, agentic AI, and wo
 - **Agentic AI and World Models**: multimodal agents, planning, tool use, and world modeling.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 EditFlow3D is accepted by AAAI 2027 .
 - *2026.11*: &nbsp;🎉🎉 StrideWorld is available on arXiv, with code, data, and leaderboard released.
-- *2026.08*: &nbsp;🎉🎉 EditFlow3D is available on arXiv.
 - *2026.02*: &nbsp;🎉🎉 RxnID was accepted by ECCV 2026.
 - *2026.02*: &nbsp;🎉🎉 RxnCaption was accepted by CVPR 2026.
 - *2025.09*: &nbsp;🎉🎉 ViewCraft3D was accepted by NeurIPS 2025.
@@ -75,7 +75,7 @@ A benchmark for scene rigidity and action consistency in interactive video world
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='https://arxiv.org/html/2608.03179v1/x1.png' alt="EditFlow3D" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='https://arxiv.org/html/2608.03179v1/x1.png' alt="EditFlow3D" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **EditFlow3D: Automated Local Editing of 3D Assets with Trajectory Preservation**
