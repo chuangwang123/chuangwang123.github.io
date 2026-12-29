@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Chuang Wang"
-description              : "Computer vision, 3D generation, agentic AI, and world models"
+description              : "3D generation, video generation, and world models"
 repository               : "chuangwang123/chuangwang123.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Chuang Wang"
   avatar           : "images/pika.png"
-  bio              : "Ph.D. @ SJTU / Shanghai AI Lab"
+  bio              : "Ph.D. student at SJTU and Shanghai AI Lab"
   location         : "Shanghai, China"
   employer         :
   pubmed           : 
@@ -37,7 +37,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
+  github           : "chuangwang123"
   google_plus      :
   keybase          :
   instagram        :
