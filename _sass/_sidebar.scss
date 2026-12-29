@@ -108,6 +108,10 @@
   vertical-align: top;
   padding-left: 10px;
   min-width: 120px;
+
+  &:first-child {
+    padding-left: 0;
+  }
   // padding-right: 25px;
   line-height: 1;
 
